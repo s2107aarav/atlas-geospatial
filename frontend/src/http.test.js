@@ -1,5 +1,10 @@
-import { afterEach, describe, expect, it, vi } from 'vitest';
-import { apiFetch, isApiUrl, parseEventBlock, ApiEventSource } from './http';
+import { beforeEach, afterEach, describe, expect, it, vi } from 'vitest';
+
+let apiFetch, isApiUrl, parseEventBlock, ApiEventSource;
+beforeEach(async () => {
+  vi.stubEnv('VITE_API_URL', '/api/v1/intelligence');
+  ({ apiFetch, isApiUrl, parseEventBlock, ApiEventSource } = await import('./http'));
+});
 
 afterEach(() => { vi.unstubAllGlobals(); vi.unstubAllEnvs(); vi.resetModules(); });
 
@@ -8,6 +13,21 @@ describe('API request boundaries', () => {
     expect(isApiUrl('/api/v1/intelligence/upload')).toBe(true);
     expect(isApiUrl('/api/v1/intelligence-malicious')).toBe(false);
     expect(isApiUrl('https://other.example/api/v1/intelligence/upload')).toBe(false);
+  });
+  it('authenticates the configured absolute API without exposing the key to the frontend origin', async () => {
+    vi.stubEnv('VITE_API_URL', 'http://localhost:8080/api/v1/intelligence');
+    vi.stubEnv('VITE_API_KEY', 'test-key');
+    vi.resetModules();
+    const { apiFetch: securedFetch, isApiUrl: configuredApiUrl } = await import('./http');
+    const fetch = vi.fn().mockResolvedValue(new Response('{}'));
+    vi.stubGlobal('fetch', fetch);
+    expect(configuredApiUrl('http://localhost:8080/api/v1/intelligence/upload')).toBe(true);
+    expect(configuredApiUrl('/api/v1/intelligence/upload')).toBe(false);
+    expect(configuredApiUrl('http://localhost:8080/api/v1/intelligence-malicious')).toBe(false);
+    await securedFetch('http://localhost:8080/api/v1/intelligence/upload');
+    expect(fetch.mock.calls[0][1].headers.get('X-API-Key')).toBe('test-key');
+    await securedFetch('/api/v1/intelligence/upload');
+    expect(fetch.mock.calls[1][1].headers.has('X-API-Key')).toBe(false);
   });
   it('preserves custom request headers', async () => {
     const fetch = vi.fn().mockResolvedValue(new Response('{}'));
