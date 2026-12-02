@@ -1,0 +1,12 @@
+title = "Atlas secret scanning"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+targetRules = ["generic-api-key"]
+description = "Fixed dummy credentials in isolated authentication and environment propagation tests"
+condition = "AND"
+paths = ['''(^|/)e2e-tests/tier3_pairwise/test_t3_pairwise\.py$''']
+regexTarget = "secret"
+regexes = ['''^(wrong-key-e2e-fail-closed|e2e-propagated-secret-123)$''']

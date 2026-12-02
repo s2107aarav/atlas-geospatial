@@ -1,7 +1,4 @@
-# Proven set: installed clean on 2026-09-05 (macOS arm64) and resolved on PyPI.
-# torch 2.12.0 / transformers 5.9.0 / torchvision 0.27.0 never existed — do not
-# re-pin those. terratorch is unused by ai-worker (official prithvi_mae.py needs
-# timm); it was removed to shrink CI failure surface.
+# Pinned runtime and test dependencies.
 numpy==2.4.6
 pika==1.4.4
 rasterio==1.4.4
@@ -9,7 +6,7 @@ torch==2.14.0
 torchvision==0.29.0
 transformers==5.16.1
 opencv-python-headless==5.0.0.93
-pillow==12.3.0
+pillow==13.0.0
 psycopg2-binary==2.9.12
 pytest==8.2.0
 huggingface_hub==1.30.0

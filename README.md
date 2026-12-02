@@ -99,6 +99,7 @@ this version. Do not reset an existing database to upgrade it.
 ## Verification
 
 ```sh
+ai-worker-env/bin/python ai-worker/prepare_test_assets.py
 make test
 make lint
 (cd frontend && npm run build)
@@ -110,7 +111,9 @@ ATLAS_TEST_DB_URL=jdbc:postgresql://127.0.0.1:5432/atlas_test \
   ATLAS_TEST_DB_USER=postgres ATLAS_TEST_DB_PASSWORD=your-password ./mvnw test
 ```
 
-The optional PostgreSQL suite writes fixtures and requires a disposable database.
+The test setup downloads the pinned MiniLM checkpoint and Prithvi v2 architecture
+source before offline execution. The optional PostgreSQL suite writes fixtures
+and requires a disposable database.
 CI creates one and applies the complete migration history. Unit tests explicitly
 allow random model weights; production inference continues to require authentic
 weights. Docker image builds and live TiTiler rendering need a Docker-capable
