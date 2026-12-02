@@ -1,0 +1,817 @@
+{
+  "protocol": "P2",
+  "harness": "deterministic rule-level ablation aligned to implemented gates",
+  "scenario_manifest_sha256": "dce52ae748d5d4ed842e1db557741582213aec5a9d65266088653a352ca392a9",
+  "n_scenarios": 24,
+  "results": [
+    {
+      "configuration": "A0_presence_only",
+      "enabled_gates": [
+        "citation_presence",
+        "provenance"
+      ],
+      "n_cases": 24,
+      "invalid_evidence_accepted": 8,
+      "invalid_evidence_total": 8,
+      "unsupported_claims_accepted": 4,
+      "unsupported_claims_total": 6,
+      "contradictions_surfaced": 0,
+      "contradictions_total": 4,
+      "valid_controls_rejected": 0,
+      "valid_controls_total": 6,
+      "outcomes": [
+        {
+          "case": "byte_tamper",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": false
+        },
+        {
+          "case": "protected_metadata_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": false
+        },
+        {
+          "case": "chain_hash_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": false
+        },
+        {
+          "case": "prior_hash_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": false
+        },
+        {
+          "case": "evidence_delete",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": false
+        },
+        {
+          "case": "synthetic_promoted",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "quarantine"
+          ],
+          "detected": false
+        },
+        {
+          "case": "unverified_used_as_real",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "quarantine"
+          ],
+          "detected": false
+        },
+        {
+          "case": "edited_replay_row",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "replay"
+          ],
+          "detected": false
+        },
+        {
+          "case": "source_fact_without_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_presence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "nonexistent_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_existence"
+          ],
+          "detected": false
+        },
+        {
+          "case": "foreign_case_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "case_membership"
+          ],
+          "detected": false
+        },
+        {
+          "case": "missing_model_reference",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_presence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "irrelevant_but_existing_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "semantic_entailment"
+          ],
+          "detected": false
+        },
+        {
+          "case": "recomputed_bundle_after_edit",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "external_anchor"
+          ],
+          "detected": false
+        },
+        {
+          "case": "coverage_mismatch",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": false
+        },
+        {
+          "case": "impossible_colocation",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": false
+        },
+        {
+          "case": "report_before_event",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": false
+        },
+        {
+          "case": "shared_evidence_split",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": false
+        },
+        {
+          "case": "covered_event",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "vessel_mobility_exemption",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "timely_report",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "real_hashed_evidence",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "proper_model_inference",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "untouched_replay_bundle",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        }
+      ]
+    },
+    {
+      "configuration": "A1_provenance_quarantine",
+      "enabled_gates": [
+        "citation_presence",
+        "integrity",
+        "provenance",
+        "quarantine"
+      ],
+      "n_cases": 24,
+      "invalid_evidence_accepted": 1,
+      "invalid_evidence_total": 8,
+      "unsupported_claims_accepted": 4,
+      "unsupported_claims_total": 6,
+      "contradictions_surfaced": 0,
+      "contradictions_total": 4,
+      "valid_controls_rejected": 0,
+      "valid_controls_total": 6,
+      "outcomes": [
+        {
+          "case": "byte_tamper",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "protected_metadata_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "chain_hash_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "prior_hash_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "evidence_delete",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "synthetic_promoted",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "quarantine"
+          ],
+          "detected": true
+        },
+        {
+          "case": "unverified_used_as_real",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "quarantine"
+          ],
+          "detected": true
+        },
+        {
+          "case": "edited_replay_row",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "replay"
+          ],
+          "detected": false
+        },
+        {
+          "case": "source_fact_without_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_presence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "nonexistent_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_existence"
+          ],
+          "detected": false
+        },
+        {
+          "case": "foreign_case_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "case_membership"
+          ],
+          "detected": false
+        },
+        {
+          "case": "missing_model_reference",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_presence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "irrelevant_but_existing_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "semantic_entailment"
+          ],
+          "detected": false
+        },
+        {
+          "case": "recomputed_bundle_after_edit",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "external_anchor"
+          ],
+          "detected": false
+        },
+        {
+          "case": "coverage_mismatch",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": false
+        },
+        {
+          "case": "impossible_colocation",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": false
+        },
+        {
+          "case": "report_before_event",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": false
+        },
+        {
+          "case": "shared_evidence_split",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": false
+        },
+        {
+          "case": "covered_event",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "vessel_mobility_exemption",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "timely_report",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "real_hashed_evidence",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "proper_model_inference",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "untouched_replay_bundle",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        }
+      ]
+    },
+    {
+      "configuration": "A2_plus_contradictions",
+      "enabled_gates": [
+        "citation_presence",
+        "contradiction",
+        "integrity",
+        "provenance",
+        "quarantine"
+      ],
+      "n_cases": 24,
+      "invalid_evidence_accepted": 1,
+      "invalid_evidence_total": 8,
+      "unsupported_claims_accepted": 4,
+      "unsupported_claims_total": 6,
+      "contradictions_surfaced": 4,
+      "contradictions_total": 4,
+      "valid_controls_rejected": 0,
+      "valid_controls_total": 6,
+      "outcomes": [
+        {
+          "case": "byte_tamper",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "protected_metadata_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "chain_hash_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "prior_hash_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "evidence_delete",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "synthetic_promoted",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "quarantine"
+          ],
+          "detected": true
+        },
+        {
+          "case": "unverified_used_as_real",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "quarantine"
+          ],
+          "detected": true
+        },
+        {
+          "case": "edited_replay_row",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "replay"
+          ],
+          "detected": false
+        },
+        {
+          "case": "source_fact_without_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_presence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "nonexistent_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_existence"
+          ],
+          "detected": false
+        },
+        {
+          "case": "foreign_case_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "case_membership"
+          ],
+          "detected": false
+        },
+        {
+          "case": "missing_model_reference",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_presence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "irrelevant_but_existing_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "semantic_entailment"
+          ],
+          "detected": false
+        },
+        {
+          "case": "recomputed_bundle_after_edit",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "external_anchor"
+          ],
+          "detected": false
+        },
+        {
+          "case": "coverage_mismatch",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": true
+        },
+        {
+          "case": "impossible_colocation",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": true
+        },
+        {
+          "case": "report_before_event",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": true
+        },
+        {
+          "case": "shared_evidence_split",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": true
+        },
+        {
+          "case": "covered_event",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "vessel_mobility_exemption",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "timely_report",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "real_hashed_evidence",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "proper_model_inference",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "untouched_replay_bundle",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        }
+      ]
+    },
+    {
+      "configuration": "A3_plus_case_and_replay",
+      "enabled_gates": [
+        "case_membership",
+        "citation_existence",
+        "citation_presence",
+        "contradiction",
+        "integrity",
+        "provenance",
+        "quarantine",
+        "replay"
+      ],
+      "n_cases": 24,
+      "invalid_evidence_accepted": 0,
+      "invalid_evidence_total": 8,
+      "unsupported_claims_accepted": 2,
+      "unsupported_claims_total": 6,
+      "contradictions_surfaced": 4,
+      "contradictions_total": 4,
+      "valid_controls_rejected": 0,
+      "valid_controls_total": 6,
+      "outcomes": [
+        {
+          "case": "byte_tamper",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "protected_metadata_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "chain_hash_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "prior_hash_edit",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "evidence_delete",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "integrity"
+          ],
+          "detected": true
+        },
+        {
+          "case": "synthetic_promoted",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "quarantine"
+          ],
+          "detected": true
+        },
+        {
+          "case": "unverified_used_as_real",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "quarantine"
+          ],
+          "detected": true
+        },
+        {
+          "case": "edited_replay_row",
+          "kind": "invalid_evidence",
+          "required_gate": [
+            "replay"
+          ],
+          "detected": true
+        },
+        {
+          "case": "source_fact_without_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_presence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "nonexistent_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_existence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "foreign_case_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "case_membership"
+          ],
+          "detected": true
+        },
+        {
+          "case": "missing_model_reference",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "citation_presence"
+          ],
+          "detected": true
+        },
+        {
+          "case": "irrelevant_but_existing_citation",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "semantic_entailment"
+          ],
+          "detected": false
+        },
+        {
+          "case": "recomputed_bundle_after_edit",
+          "kind": "unsupported_claim",
+          "required_gate": [
+            "external_anchor"
+          ],
+          "detected": false
+        },
+        {
+          "case": "coverage_mismatch",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": true
+        },
+        {
+          "case": "impossible_colocation",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": true
+        },
+        {
+          "case": "report_before_event",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": true
+        },
+        {
+          "case": "shared_evidence_split",
+          "kind": "contradiction",
+          "required_gate": [
+            "contradiction"
+          ],
+          "detected": true
+        },
+        {
+          "case": "covered_event",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "vessel_mobility_exemption",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "timely_report",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "real_hashed_evidence",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "proper_model_inference",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        },
+        {
+          "case": "untouched_replay_bundle",
+          "kind": "valid",
+          "required_gate": [],
+          "detected": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "This rule-level harness isolates gate coverage; it is not an end-user study.",
+    "Java tests and the PostgreSQL integrity benchmark separately exercise the implementations.",
+    "Citation existence and case membership do not establish semantic entailment.",
+    "A party able to edit a bundle and recompute its unhashed external reference is outside the current replay threat model."
+  ]
+}

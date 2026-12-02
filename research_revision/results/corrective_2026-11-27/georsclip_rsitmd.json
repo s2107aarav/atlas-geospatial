@@ -1,0 +1,34 @@
+{
+  "model": "Zilun/GeoRSCLIP:RS5M_ViT-B-32",
+  "revision": "4920188e6eba4e711ef9848cfd7cb77e874ee33f",
+  "checkpoint_sha256": "129bafaa6a097b8be52e2babf27d24f0a934dae919201e538dc698611bd1ea01",
+  "dataset_manifest_sha256": "00bbb53f97d04fa748ca2a0e73ca735ab3f5d5a99af1be4a6dede9520a9d9663",
+  "preprocessing": "openclip-vitb32-224-v1",
+  "n_images": 452,
+  "n_captions": 2260,
+  "text_to_image": {
+    "R@1": 12.35,
+    "R@5": 38.58,
+    "R@10": 55.31
+  },
+  "image_to_text": {
+    "R@1": 15.49,
+    "R@5": 32.96,
+    "R@10": 43.58
+  },
+  "cache": {
+    "origin": "generated in this run",
+    "image_embeddings_sha256": "15a4674079095a7027d135ee4a67a138ad2ccbdbca84caff0c444aeebcb84285",
+    "text_embeddings_sha256": "69fea6a7a9411c0a3518dc10e197e751158cb5dd0224703c26bde0f6a24efcde",
+    "embedding_dimension": 512,
+    "image_shape": [
+      452,
+      512
+    ],
+    "text_shape": [
+      2260,
+      512
+    ]
+  },
+  "mean_recall": 33.05
+}

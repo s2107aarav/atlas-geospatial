@@ -1,0 +1,132 @@
+name: CI
+
+permissions:
+  contents: read
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  build-and-test-java:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: atlas-ci
+          POSTGRES_DB: atlas_ci
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d atlas_ci"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      ATLAS_TEST_DB_URL: jdbc:postgresql://127.0.0.1:5432/atlas_ci
+      ATLAS_TEST_DB_PASSWORD: atlas-ci
+    defaults:
+      run:
+        working-directory: geospatial-orchestrator
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+        cache: maven
+
+    - name: Apply database migrations
+      env:
+        PGPASSWORD: atlas-ci
+      run: |
+        for migration in ../db/init/*.sql; do
+          psql -h 127.0.0.1 -U postgres -d atlas_ci -v ON_ERROR_STOP=1 -f "$migration"
+        done
+
+    - name: Build and Test with Maven
+      run: ./mvnw test -B
+
+  build-and-test-python:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ai-worker
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+        cache: 'pip'
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+    - name: Run Pytest
+      run: |
+        HF_HUB_OFFLINE=1 OFFLINE_MODE=true ALLOW_RANDOM_WEIGHTS=true pytest tests/ -v
+
+  frontend-lint-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+        cache: 'npm'
+        cache-dependency-path: frontend/package-lock.json
+    - name: Install
+      run: npm ci
+    - name: Test
+      run: npm test
+    - name: Lint
+      run: npm run lint
+    - name: Build
+      run: npm run build
+
+  docker-build:
+    needs: [build-and-test-java, build-and-test-python, frontend-lint-build]
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Build backend
+      run: docker build ./geospatial-orchestrator
+    - name: Build ai-worker
+      run: docker build ./ai-worker
+    - name: Build frontend
+      run: docker build ./frontend
+
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+    - name: Gitleaks secret scan
+      uses: gitleaks/gitleaks-action@v2
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  trivy-fs:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Trivy filesystem scan (HIGH,CRITICAL)
+      uses: aquasecurity/trivy-action@0.24.0
+      with:
+        scan-type: fs
+        scan-ref: .
+        severity: HIGH,CRITICAL
+        exit-code: '1'

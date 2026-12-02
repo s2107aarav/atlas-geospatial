@@ -1,0 +1,284 @@
+{
+  "protocol": "P4",
+  "model": {
+    "model_id": "ibm-nasa-geospatial/Prithvi-EO-1.0-100M",
+    "revision": "f3a9ea7a1723621b0aeceb4de993093704d712c5",
+    "model_class": "OfficialPrithviFeatures",
+    "model_source": "official_prithvi_mae",
+    "parameter_count": 112639488,
+    "is_pretrained": true,
+    "embedding_dimension": 768,
+    "device": "mps",
+    "preprocessing_version": "1.1.0-s2-hls6-physical",
+    "input_shape": [
+      1,
+      6,
+      3,
+      224,
+      224
+    ],
+    "input_bands": [
+      "B02",
+      "B03",
+      "B04",
+      "B8A",
+      "B11",
+      "B12"
+    ],
+    "band_configuration": "B02,B03,B04,B8A,B11,B12",
+    "model_config_band_labels": [
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07"
+    ],
+    "physical_channels": [
+      "BLUE",
+      "GREEN",
+      "RED",
+      "NIR_NARROW",
+      "SWIR1",
+      "SWIR2"
+    ],
+    "source_mapping": "Sentinel-2 B02,B03,B04,B8A,B11,B12 -> HLS blue,green,red,narrow-NIR,SWIR1,SWIR2",
+    "static_frame_repeat": true
+  },
+  "checkpoint_sha256": "7fac0c8a8693198e32a055e0c5a967f8b005f382182b63df1b29fdcd5c880731",
+  "dataset": "EuroSAT multispectral",
+  "task": "within-corpus land-cover category proxy",
+  "n_queries": 500,
+  "n_classes": 10,
+  "per_class": 50,
+  "exact_content_duplicates_excluded": 0,
+  "query_identity_excluded": true,
+  "sample_manifest_sha256": "68edefa9abee4c7ec3bff2206a9586c02a93f0afd25970cfd384d1718629089d",
+  "embedding_norm_max_error": 1.1920928955078125e-07,
+  "elapsed_seconds": 0.963,
+  "device": "mps",
+  "environment": {
+    "python": "3.11.5",
+    "torch": "2.14.0",
+    "numpy": "2.4.6",
+    "platform": "macOS-26.3.1-arm64-arm-64bit"
+  },
+  "modes": [
+    {
+      "mode": "embedding_only",
+      "R@1": 67.6,
+      "R@1_95pct_wilson": [
+        63.38,
+        71.55
+      ],
+      "R@5": 88.0,
+      "R@5_95pct_wilson": [
+        84.86,
+        90.56
+      ],
+      "R@10": 94.8,
+      "R@10_95pct_wilson": [
+        92.49,
+        96.43
+      ],
+      "MRR": 0.769,
+      "top1_by_class": {
+        "AnnualCrop": 64.0,
+        "Forest": 86.0,
+        "HerbaceousVegetation": 62.0,
+        "Highway": 42.0,
+        "Industrial": 78.0,
+        "Pasture": 70.0,
+        "PermanentCrop": 62.0,
+        "Residential": 54.0,
+        "River": 62.0,
+        "SeaLake": 96.0
+      }
+    },
+    {
+      "mode": "ndvi_only",
+      "R@1": 22.0,
+      "R@1_95pct_wilson": [
+        18.59,
+        25.84
+      ],
+      "R@5": 59.2,
+      "R@5_95pct_wilson": [
+        54.84,
+        63.42
+      ],
+      "R@10": 80.8,
+      "R@10_95pct_wilson": [
+        77.12,
+        84.01
+      ],
+      "MRR": 0.3856,
+      "top1_by_class": {
+        "AnnualCrop": 8.0,
+        "Forest": 44.0,
+        "HerbaceousVegetation": 8.0,
+        "Highway": 6.0,
+        "Industrial": 10.0,
+        "Pasture": 28.0,
+        "PermanentCrop": 10.0,
+        "Residential": 12.0,
+        "River": 12.0,
+        "SeaLake": 82.0
+      }
+    },
+    {
+      "mode": "ndwi_only",
+      "R@1": 24.0,
+      "R@1_95pct_wilson": [
+        20.46,
+        27.93
+      ],
+      "R@5": 62.2,
+      "R@5_95pct_wilson": [
+        57.87,
+        66.34
+      ],
+      "R@10": 77.6,
+      "R@10_95pct_wilson": [
+        73.74,
+        81.04
+      ],
+      "MRR": 0.4029,
+      "top1_by_class": {
+        "AnnualCrop": 4.0,
+        "Forest": 22.0,
+        "HerbaceousVegetation": 18.0,
+        "Highway": 10.0,
+        "Industrial": 22.0,
+        "Pasture": 30.0,
+        "PermanentCrop": 18.0,
+        "Residential": 12.0,
+        "River": 10.0,
+        "SeaLake": 94.0
+      }
+    },
+    {
+      "mode": "brightness_only",
+      "R@1": 20.4,
+      "R@1_95pct_wilson": [
+        17.1,
+        24.15
+      ],
+      "R@5": 56.0,
+      "R@5_95pct_wilson": [
+        51.62,
+        60.29
+      ],
+      "R@10": 78.4,
+      "R@10_95pct_wilson": [
+        74.58,
+        81.78
+      ],
+      "MRR": 0.3783,
+      "top1_by_class": {
+        "AnnualCrop": 20.0,
+        "Forest": 52.0,
+        "HerbaceousVegetation": 4.0,
+        "Highway": 16.0,
+        "Industrial": 28.0,
+        "Pasture": 16.0,
+        "PermanentCrop": 14.0,
+        "Residential": 20.0,
+        "River": 10.0,
+        "SeaLake": 24.0
+      }
+    },
+    {
+      "mode": "spectral_only",
+      "R@1": 39.2,
+      "R@1_95pct_wilson": [
+        35.02,
+        43.55
+      ],
+      "R@5": 72.2,
+      "R@5_95pct_wilson": [
+        68.12,
+        75.95
+      ],
+      "R@10": 86.4,
+      "R@10_95pct_wilson": [
+        83.12,
+        89.13
+      ],
+      "MRR": 0.542,
+      "top1_by_class": {
+        "AnnualCrop": 28.0,
+        "Forest": 64.0,
+        "HerbaceousVegetation": 32.0,
+        "Highway": 12.0,
+        "Industrial": 44.0,
+        "Pasture": 22.0,
+        "PermanentCrop": 30.0,
+        "Residential": 30.0,
+        "River": 34.0,
+        "SeaLake": 96.0
+      }
+    },
+    {
+      "mode": "hybrid_0.70_0.15_0.10_0.05",
+      "R@1": 55.6,
+      "R@1_95pct_wilson": [
+        51.22,
+        59.9
+      ],
+      "R@5": 85.0,
+      "R@5_95pct_wilson": [
+        81.6,
+        87.86
+      ],
+      "R@10": 92.8,
+      "R@10_95pct_wilson": [
+        90.19,
+        94.75
+      ],
+      "MRR": 0.682,
+      "top1_by_class": {
+        "AnnualCrop": 54.0,
+        "Forest": 74.0,
+        "HerbaceousVegetation": 64.0,
+        "Highway": 26.0,
+        "Industrial": 72.0,
+        "Pasture": 38.0,
+        "PermanentCrop": 50.0,
+        "Residential": 36.0,
+        "River": 46.0,
+        "SeaLake": 96.0
+      }
+    }
+  ],
+  "paired_comparison": [
+    {
+      "left": "embedding_only",
+      "right": "hybrid_0.70_0.15_0.10_0.05",
+      "same_query_n": 500,
+      "left_correct_right_incorrect": 86,
+      "left_incorrect_right_correct": 26,
+      "both_correct": 252,
+      "both_incorrect": 136,
+      "delta_R@1_points_right_minus_left": -12.0,
+      "mcnemar_exact_two_sided_p": 0.0
+    },
+    {
+      "left": "embedding_only",
+      "right": "spectral_only",
+      "same_query_n": 500,
+      "left_correct_right_incorrect": 173,
+      "left_incorrect_right_correct": 31,
+      "both_correct": 165,
+      "both_incorrect": 131,
+      "delta_R@1_points_right_minus_left": -28.4,
+      "mcnemar_exact_two_sided_p": 0.0
+    }
+  ],
+  "limitations": [
+    "Labels measure land-cover category agreement, not investigative relevance.",
+    "The same deterministic subset serves as query and gallery after identity and exact-content exclusion.",
+    "No geographic holdout is available in the public EuroSAT distribution used here.",
+    "Single-date frames are repeated to T=3 and do not test temporal reasoning."
+  ]
+}

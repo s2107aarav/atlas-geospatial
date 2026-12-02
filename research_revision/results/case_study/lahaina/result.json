@@ -1,0 +1,135 @@
+{
+  "protocol": "P8-illustrative-case",
+  "case": "Lahaina, Maui, before/after public Sentinel-2 L2A",
+  "bbox_wgs84": [
+    -156.695,
+    20.865,
+    -156.64,
+    20.91
+  ],
+  "stac_api": "https://earth-search.aws.element84.com/v1/search",
+  "collection": "sentinel-2-l2a",
+  "items": {
+    "before": {
+      "id": "S2A_4QGJ_20230724_0_L2A",
+      "datetime": "2023-07-24T21:09:39.138000Z",
+      "cloud_cover_scene_percent": 8.160262,
+      "asset_hrefs": {
+        "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B02.tif",
+        "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B03.tif",
+        "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B04.tif",
+        "nir08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B8A.tif",
+        "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B11.tif",
+        "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B12.tif"
+      }
+    },
+    "after": {
+      "id": "S2B_4QGJ_20230818_0_L2A",
+      "datetime": "2023-08-18T21:09:39.722000Z",
+      "cloud_cover_scene_percent": 8.564623,
+      "asset_hrefs": {
+        "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B02.tif",
+        "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B03.tif",
+        "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B04.tif",
+        "nir08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B8A.tif",
+        "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B11.tif",
+        "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B12.tif"
+      }
+    }
+  },
+  "stac_response_sha256": "f88ee816f107a5c1b54b05210be9a88a839f6bcb37d0e13ffe75f917d0500adb",
+  "crop_array_sha256": {
+    "before": "01ccc117ff71518a1b33154a1ec8071312175f799c171e148754e471de2c3c2b",
+    "after": "06368fd5c3ebaf5190c8beaa121e473a726a4f70550d0293f3703d08d2419fc2"
+  },
+  "crop_shape": [
+    6,
+    224,
+    224
+  ],
+  "physical_channels": [
+    "BLUE",
+    "GREEN",
+    "RED",
+    "NIR_NARROW",
+    "SWIR1",
+    "SWIR2"
+  ],
+  "source_band_assets": [
+    "blue",
+    "green",
+    "red",
+    "nir08",
+    "swir16",
+    "swir22"
+  ],
+  "before_telemetry": {
+    "mean_ndvi": 0.2628408670425415,
+    "mean_ndwi": -0.3181622326374054,
+    "mean_visible_dn": 862.7715454101562
+  },
+  "after_telemetry": {
+    "mean_ndvi": 0.16894735395908356,
+    "mean_ndwi": -0.24726702272891998,
+    "mean_visible_dn": 936.9710693359375
+  },
+  "mean_ndvi_delta_after_minus_before": -0.09389349073171616,
+  "mean_dnbr_before_minus_after": 0.08813613653182983,
+  "fraction_dnbr_gt_0_27": 0.11385921556122448,
+  "prithvi_embedding_cosine_similarity": 0.9954994320869446,
+  "prithvi_embedding_cosine_distance": 0.00450056791305542,
+  "model": {
+    "model_id": "ibm-nasa-geospatial/Prithvi-EO-1.0-100M",
+    "revision": "f3a9ea7a1723621b0aeceb4de993093704d712c5",
+    "model_class": "OfficialPrithviFeatures",
+    "model_source": "official_prithvi_mae",
+    "parameter_count": 112639488,
+    "is_pretrained": true,
+    "embedding_dimension": 768,
+    "device": "mps",
+    "preprocessing_version": "1.1.0-s2-hls6-physical",
+    "input_shape": [
+      1,
+      6,
+      3,
+      224,
+      224
+    ],
+    "input_bands": [
+      "B02",
+      "B03",
+      "B04",
+      "B8A",
+      "B11",
+      "B12"
+    ],
+    "band_configuration": "B02,B03,B04,B8A,B11,B12",
+    "model_config_band_labels": [
+      "B02",
+      "B03",
+      "B04",
+      "B05",
+      "B06",
+      "B07"
+    ],
+    "physical_channels": [
+      "BLUE",
+      "GREEN",
+      "RED",
+      "NIR_NARROW",
+      "SWIR1",
+      "SWIR2"
+    ],
+    "source_mapping": "Sentinel-2 B02,B03,B04,B8A,B11,B12 -> HLS blue,green,red,narrow-NIR,SWIR1,SWIR2",
+    "static_frame_repeat": true
+  },
+  "environment": {
+    "python": "3.11.5",
+    "torch": "2.12.0",
+    "numpy": "2.4.6",
+    "rasterio": "1.4.4",
+    "platform": "macOS-26.3.1-arm64-arm-64bit"
+  },
+  "elapsed_seconds": 699.256,
+  "interpretation_boundary": "This is an illustrative two-scene change trace, not a validated burn-severity map, causal attribution, or operational forensic conclusion. Scene-level cloud percentages do not certify cloud-free pixels inside the crop."
+}

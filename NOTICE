@@ -1,0 +1,29 @@
+Atlas — Geospatial Investigation Platform
+Copyright 2026 Aarav Singh
+
+Third-party attributions.
+This file is informational and does not modify the Apache-2.0 License.
+
+- EuroSAT dataset (Helber et al. 2019, IEEE JSTARS 12(7):2217-2226,
+  DOI 10.1109/JSTARS.2019.2918242). Distributed by its authors; this project
+  uses it for retrieval benchmarking with synthetic display coordinates.
+- NASA-IBM Prithvi-EO-1.0-100M foundation model
+  (ibm-nasa-geospatial/Prithvi-EO-1.0-100M, rev f3a9ea7...). Code Apache-2.0;
+  weights subject to the model card terms — see the Hugging Face model page.
+- NASA-IBM Prithvi-EO-2.0-100M-TL foundation model
+  (ibm-nasa-geospatial/Prithvi-EO-2.0-100M-TL, rev 2c84e383...). Code Apache-2.0;
+  weights subject to the model card terms.
+- GeoRSCLIP RS5M ViT-B/32 vision-language model (Zilun/GeoRSCLIP,
+  rev 4920188e...). Repository MIT; weights tagged CC on Hugging Face —
+  verify terms before commercial use.
+- Ultralytics YOLO11n-OBB detector weights (assets release v8.3.0):
+  AGPL-3.0. Used unmodified, server-side; source available per license.
+  ultralytics package likewise AGPL-3.0.
+- sentence-transformers/all-MiniLM-L6-v2 text embeddings (Apache-2.0).
+- LEVIR-CD+ mirror (blanchon/LEVIR_CDPlus; Chen & Shi 2020, Remote Sensing
+  12(10):1662) and RSITMD (Yuan et al. 2021, TGRS) — evaluation only.
+- OpenStreetMap data © OpenStreetMap contributors (ODbL); NASA FIRMS
+  (open, key-gated); STAC specification (Apache-2.0).
+- Sentinel-2 / Copernicus Programme data © European Space Agency / EU.
+- EOX Sentinel-2 cloudless mosaics © EOX IT Services / ESA (WMTS, attribution
+  shown in-UI per layer).

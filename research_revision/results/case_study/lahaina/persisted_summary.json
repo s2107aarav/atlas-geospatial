@@ -1,0 +1,1 @@
+{"modelRef":"deterministic-copilot/1","evidenceCount":3,"bySource":{"ANALYST_OBSERVATION":1,"DOCUMENT":2},"conflictingHypotheses":[],"tag":"MODEL_INFERENCE","text":"Investigation holds 3 evidence rows (0 synthetic), 1 hypotheses. Sources: {ANALYST_OBSERVATION=1, DOCUMENT=2}. 0 hypotheses show contradiction. ","byStrength":{"THIRD_PARTY_REPORT":2,"ANALYST_JUDGMENT":1}}

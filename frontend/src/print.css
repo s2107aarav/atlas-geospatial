@@ -1,0 +1,25 @@
+/* Batch 6: print stylesheet for evidence-backed products. Screen HUD stays dark;
+   print renders light, linear, and complete. */
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  button, input, select, textarea {
+    display: none !important;
+  }
+  .glass-panel, div[class*="bg-black"] {
+    background: #fff !important;
+    border-color: #999 !important;
+    box-shadow: none !important;
+    color: #000 !important;
+  }
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .max-h-56, .max-h-40, .max-h-32, .overflow-y-auto, .overflow-x-auto {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}

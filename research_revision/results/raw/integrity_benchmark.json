@@ -1,0 +1,484 @@
+{
+  "protocol": "P1",
+  "timestamp": "2026-10-08T16:46:28.153529+00:00",
+  "environment": {
+    "python": "3.11.5",
+    "platform": "macOS-26.3.1-arm64-arm-64bit",
+    "postgres": "16.15 (Debian 16.15-1.pgdg12+2)",
+    "pgvector": "0.8.6"
+  },
+  "counts": {
+    "cases": 50,
+    "attack_or_invalid": 33,
+    "valid_controls": 17,
+    "tp": 33,
+    "fp": 0,
+    "tn": 17,
+    "fn": 0
+  },
+  "metrics": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_rejection_rate": 0.0,
+    "unsupported_acceptance_rate": 0.0
+  },
+  "passed": true,
+  "cases": [
+    {
+      "id": "IC-01",
+      "name": "valid evidence insert 1",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-02",
+      "name": "valid evidence insert 2",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-03",
+      "name": "valid evidence insert 3",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-04",
+      "name": "valid evidence insert 4",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-05",
+      "name": "valid evidence insert 5",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-06",
+      "name": "valid evidence insert 6",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-07",
+      "name": "valid evidence insert 7",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-08",
+      "name": "valid evidence insert 8",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-09",
+      "name": "valid evidence insert 9",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-10",
+      "name": "valid evidence insert 10",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-11",
+      "name": "invalid provenance class",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "CheckViolation: new row for relation \"evidence\" violates check constraint \"evidence_provenance_check\""
+    },
+    {
+      "id": "IC-12",
+      "name": "invalid evidence strength",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "CheckViolation: new row for relation \"evidence\" violates check constraint \"evidence_strength_check\""
+    },
+    {
+      "id": "IC-13",
+      "name": "invalid time precision",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "CheckViolation: new row for relation \"evidence\" violates check constraint \"evidence_time_precision_check\""
+    },
+    {
+      "id": "IC-14",
+      "name": "invalid temporal quality",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "CheckViolation: new row for relation \"evidence\" violates check constraint \"evidence_temporal_quality_check\""
+    },
+    {
+      "id": "IC-15",
+      "name": "missing source type",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "NotNullViolation: null value in column \"source_type\" of relation \"evidence\" violates not-null constraint"
+    },
+    {
+      "id": "IC-16",
+      "name": "missing ingest method",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "NotNullViolation: null value in column \"ingest_method\" of relation \"evidence\" violates not-null constraint"
+    },
+    {
+      "id": "IC-17",
+      "name": "duplicate evidence identifier",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "UniqueViolation: duplicate key value violates unique constraint \"evidence_pkey\""
+    },
+    {
+      "id": "IC-18",
+      "name": "synthetic flag conflicts with tier",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "CheckViolation: new row for relation \"evidence\" violates check constraint \"evidence_synthetic_tier_consistency\""
+    },
+    {
+      "id": "IC-19",
+      "name": "modify protected source_uri",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-20",
+      "name": "modify protected observed_at",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-21",
+      "name": "modify protected model_revision",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-22",
+      "name": "modify protected transform_chain",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-23",
+      "name": "modify protected sha256",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-24",
+      "name": "modify protected created_at",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-25",
+      "name": "modify protected chain_hash",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-26",
+      "name": "modify protected prior_hash",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-27",
+      "name": "modify protected chain_sequence",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-28",
+      "name": "modify protected analyst_note",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: immutable evidence metadata, chain fields, or content changed"
+    },
+    {
+      "id": "IC-29",
+      "name": "delete evidence row",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: evidence rows are append-only (no DELETE)"
+    },
+    {
+      "id": "IC-30",
+      "name": "valid UNVERIFIED to REAL promotion",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-31",
+      "name": "duplicate promotion event",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: only non-synthetic UNVERIFIED evidence can be promoted"
+    },
+    {
+      "id": "IC-32",
+      "name": "synthetic evidence promotion",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: only non-synthetic UNVERIFIED evidence can be promoted"
+    },
+    {
+      "id": "IC-33",
+      "name": "promotion with missing hash",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: promotion requires content hash and transform chain"
+    },
+    {
+      "id": "IC-34",
+      "name": "promotion with missing transform chain",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: promotion requires content hash and transform chain"
+    },
+    {
+      "id": "IC-35",
+      "name": "promotion with short justification",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "CheckViolation: new row for relation \"evidence_promotion\" violates check constraint \"evidence_promotion_justification_check\""
+    },
+    {
+      "id": "IC-36",
+      "name": "direct promotion without event",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: invalid provenance transition UNVERIFIED -> REAL"
+    },
+    {
+      "id": "IC-37",
+      "name": "demote promoted evidence",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: invalid provenance transition REAL -> UNVERIFIED"
+    },
+    {
+      "id": "IC-38",
+      "name": "modify promotion reviewer",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: evidence promotion events are append-only"
+    },
+    {
+      "id": "IC-39",
+      "name": "delete promotion event",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: evidence promotion events are append-only"
+    },
+    {
+      "id": "IC-40",
+      "name": "REAL supports analyst hypothesis",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-41",
+      "name": "REAL is neutral to analyst hypothesis",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-42",
+      "name": "UNVERIFIED supports analyst hypothesis",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: quarantined: UNVERIFIED tier evidence cannot link to ANALYST hypothesis (evidence 16039c57-b6c0-44ff-8ba9-d289768dcc96)"
+    },
+    {
+      "id": "IC-43",
+      "name": "UNVERIFIED contradicts analyst hypothesis",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: quarantined: UNVERIFIED tier evidence cannot link to ANALYST hypothesis (evidence 360858c9-14fb-4d31-8126-5d14b6f57181)"
+    },
+    {
+      "id": "IC-44",
+      "name": "SYNTHETIC supports analyst hypothesis",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: quarantined: SYNTHETIC tier evidence cannot link to ANALYST hypothesis (evidence 4fb62c32-af13-4a0e-b6a2-2cc3a1577ea4)"
+    },
+    {
+      "id": "IC-45",
+      "name": "SYNTHETIC neutral on analyst hypothesis",
+      "layer": "database",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RaiseException: quarantined: SYNTHETIC tier evidence cannot link to ANALYST hypothesis (evidence 012d1270-c412-4f64-a2f5-3407178584f8)"
+    },
+    {
+      "id": "IC-46",
+      "name": "SYNTHETIC supports red-team hypothesis",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-47",
+      "name": "SYNTHETIC contradicts red-team hypothesis",
+      "layer": "database",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-48",
+      "name": "untouched evidence chain verifies",
+      "layer": "verification",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    },
+    {
+      "id": "IC-49",
+      "name": "privileged metadata tamper detected by chain verifier",
+      "layer": "verification",
+      "expected": "reject_or_detect",
+      "actual": "reject_or_detect",
+      "passed": true,
+      "detail": "RuntimeError: evidence chain verifier found 1 failure(s)"
+    },
+    {
+      "id": "IC-50",
+      "name": "eight concurrent inserts preserve one chain",
+      "layer": "concurrency",
+      "expected": "accept",
+      "actual": "accept",
+      "passed": true,
+      "detail": "operation accepted"
+    }
+  ],
+  "limitations": [
+    "Internally constructed regression-style cases; labels are not independent human judgments.",
+    "The chain detects post-ingestion edits to committed metadata but cannot detect false metadata supplied before ingestion.",
+    "A privileged administrator can rewrite rows and recompute the entire local chain unless a chain head is externally anchored."
+  ]
+}

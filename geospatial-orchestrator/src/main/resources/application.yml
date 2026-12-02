@@ -1,0 +1,87 @@
+spring:
+  application:
+    name: geospatial-orchestrator
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/postgres}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: false
+
+  # DDL discipline (ADR-005): ddl-auto stays on validate — the update-mode table
+  # fights are over. Flyway was evaluated and reverted: community Flyway 11.x
+  # does not support local PostgreSQL 18, and Boot 4 ships no autoconfiguration.
+  # Fresh docker volumes still seed from db/init; schema changes ship as new
+  # numbered files there plus matching entity mappings. Revisit when PG < 17 or
+  # Flyway supports PG 18.
+
+  rabbitmq:
+    host: ${SPRING_RABBITMQ_HOST:localhost}
+    port: ${SPRING_RABBITMQ_PORT:5672}
+    username: ${SPRING_RABBITMQ_USERNAME:guest}
+    password: ${SPRING_RABBITMQ_PASSWORD:guest}
+    listener:
+      simple:
+        acknowledge-mode: manual
+        prefetch: 1
+
+  data:
+    redis:
+      host: ${SPRING_REDIS_HOST:localhost}
+      port: ${SPRING_REDIS_PORT:6379}
+      password: ${SPRING_REDIS_PASSWORD:}
+      # Bounded: request threads must never block indefinitely on the state store.
+      timeout: 2s
+      connect-timeout: 2s
+      lettuce:
+        pool:
+          max-active: 16
+          max-idle: 8
+          max-wait: 2s
+
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.military.intelligence: INFO
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus,metrics
+  metrics:
+    tags:
+      application: geospatial-orchestrator
+
+app:
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:4173,http://127.0.0.1:5173,http://127.0.0.1:4173}
+  data:
+    dir: ${DATA_DIR:../data}
+  upload:
+    dir: ${UPLOAD_DIR:/tmp/geo_ingest/}
+
+llm:
+  api:
+    url: ${LLM_API_URL:http://localhost:11434/v1/chat/completions}
+  model:
+    name: ${LLM_MODEL_NAME:qwen2.5:3b}
+
+cdse:
+  stac:
+    base-url: ${CDSE_STAC_BASE_URL:https://stac.dataspace.copernicus.eu/v1}

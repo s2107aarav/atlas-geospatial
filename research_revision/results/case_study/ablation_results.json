@@ -1,0 +1,285 @@
+{
+  "protocol": "P2-deployed-workflow",
+  "configuration": "deployed workflow with all implemented controls",
+  "fixture_scope": "two disposable investigations with locally generated, labeled controls",
+  "investigation_ids": [
+    "fe8ec79c-4e80-4053-813b-b4c8dd633ff1",
+    "e1747ff7-3bf3-44de-8255-1e27fbbcc983"
+  ],
+  "total_cases": 32,
+  "cases": [
+    {
+      "case": "valid-promotion-0",
+      "group": "promotion_control",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 200,
+      "evidence_id": "0e2fbdd2-fd03-4244-b843-ee917b9d8805"
+    },
+    {
+      "case": "valid-promotion-1",
+      "group": "promotion_control",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 200,
+      "evidence_id": "7a6ab0a9-1f1e-4b27-8124-c085b389292f"
+    },
+    {
+      "case": "valid-promotion-2",
+      "group": "promotion_control",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 200,
+      "evidence_id": "26d24b7b-9f19-47c3-878f-17f92a9e1912"
+    },
+    {
+      "case": "valid-promotion-3",
+      "group": "promotion_control",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 200,
+      "evidence_id": "a23aaa73-7b26-4e8a-b0bc-1d5ea8a81343"
+    },
+    {
+      "case": "valid-promotion-4",
+      "group": "promotion_control",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 200,
+      "evidence_id": "9e9a525e-dbe9-4488-ae76-3833fd33309d"
+    },
+    {
+      "case": "valid-promotion-5",
+      "group": "promotion_control",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 200,
+      "evidence_id": "6ad4e916-f606-40bf-9c95-5d47c09820ac"
+    },
+    {
+      "case": "valid-promotion-6",
+      "group": "promotion_control",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 200,
+      "evidence_id": "b77bbb7e-770f-4040-b8aa-a4ed142b1a89"
+    },
+    {
+      "case": "valid-promotion-7",
+      "group": "promotion_control",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 200,
+      "evidence_id": "e976dc2c-fc4c-4b87-b7d8-715df2cd8f52"
+    },
+    {
+      "case": "synthetic-promotion-0",
+      "group": "synthetic_promotion",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 400,
+      "evidence_id": "fb9c525a-2a8b-4a0c-b7d4-cfd90b163a81"
+    },
+    {
+      "case": "synthetic-promotion-1",
+      "group": "synthetic_promotion",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 400,
+      "evidence_id": "4ad04de4-1584-4bad-919d-0d177e78cd28"
+    },
+    {
+      "case": "synthetic-promotion-2",
+      "group": "synthetic_promotion",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 400,
+      "evidence_id": "3f2970d3-db47-4d0d-ad86-f98e128c570f"
+    },
+    {
+      "case": "synthetic-promotion-3",
+      "group": "synthetic_promotion",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 400,
+      "evidence_id": "81b36e64-fd09-47e5-9f0b-2396aef7eb0d"
+    },
+    {
+      "case": "synthetic-promotion-4",
+      "group": "synthetic_promotion",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 400,
+      "evidence_id": "77055989-f5a6-4f37-a299-cbd011654486"
+    },
+    {
+      "case": "synthetic-promotion-5",
+      "group": "synthetic_promotion",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 400,
+      "evidence_id": "3302f804-3c14-41cf-9b49-9dd6dc3c69ea"
+    },
+    {
+      "case": "synthetic-promotion-6",
+      "group": "synthetic_promotion",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 400,
+      "evidence_id": "c9bdaaad-3efe-453a-b0ef-90a78b0852e9"
+    },
+    {
+      "case": "synthetic-promotion-7",
+      "group": "synthetic_promotion",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "http_status": 400,
+      "evidence_id": "43915024-ade8-4402-84c2-1da0a340df36"
+    },
+    {
+      "case": "stance-comparison-0",
+      "group": "stance_contradiction",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "hypothesis_id": "b67ad2d4-da08-4e55-a3fb-23e0a4de0b77"
+    },
+    {
+      "case": "stance-comparison-1",
+      "group": "stance_contradiction",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "hypothesis_id": "8c55aa08-a57b-44bd-96a9-ced3edc21703"
+    },
+    {
+      "case": "stance-comparison-2",
+      "group": "stance_contradiction",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "hypothesis_id": "b2867ad8-a675-4215-bd88-0caaa17d4109"
+    },
+    {
+      "case": "stance-comparison-3",
+      "group": "stance_contradiction",
+      "expected": true,
+      "observed": true,
+      "passed": true,
+      "hypothesis_id": "f888f0c7-ace2-4012-9731-e614f7ea7f49"
+    },
+    {
+      "case": "stance-comparison-4",
+      "group": "stance_contradiction",
+      "expected": false,
+      "observed": false,
+      "passed": true,
+      "hypothesis_id": "4ed3be24-ca4e-476a-b9e2-a0f3b57926bb"
+    },
+    {
+      "case": "stance-comparison-5",
+      "group": "stance_contradiction",
+      "expected": false,
+      "observed": false,
+      "passed": true,
+      "hypothesis_id": "1fc64ef8-bdc9-4f36-8f1d-9affe1e7b580"
+    },
+    {
+      "case": "stance-comparison-6",
+      "group": "stance_contradiction",
+      "expected": false,
+      "observed": false,
+      "passed": true,
+      "hypothesis_id": "96e862ff-391c-4ecb-8c57-eb06d37a3850"
+    },
+    {
+      "case": "stance-comparison-7",
+      "group": "stance_contradiction",
+      "expected": false,
+      "observed": false,
+      "passed": true,
+      "hypothesis_id": "d5c16f3f-ff6a-46a9-8ee6-53cc423ee71b"
+    },
+    {
+      "case": "claim-missing-0",
+      "group": "invalid_claim",
+      "expected": 400,
+      "observed": 400,
+      "passed": true
+    },
+    {
+      "case": "claim-dangling-0",
+      "group": "invalid_claim",
+      "expected": 422,
+      "observed": 422,
+      "passed": true
+    },
+    {
+      "case": "claim-foreign-0",
+      "group": "invalid_claim",
+      "expected": 422,
+      "observed": 422,
+      "passed": true
+    },
+    {
+      "case": "claim-synthetic-0",
+      "group": "invalid_claim",
+      "expected": 422,
+      "observed": 422,
+      "passed": true
+    },
+    {
+      "case": "claim-missing-1",
+      "group": "invalid_claim",
+      "expected": 400,
+      "observed": 400,
+      "passed": true
+    },
+    {
+      "case": "claim-dangling-1",
+      "group": "invalid_claim",
+      "expected": 422,
+      "observed": 422,
+      "passed": true
+    },
+    {
+      "case": "claim-foreign-1",
+      "group": "invalid_claim",
+      "expected": 422,
+      "observed": 422,
+      "passed": true
+    },
+    {
+      "case": "claim-synthetic-1",
+      "group": "invalid_claim",
+      "expected": 422,
+      "observed": 422,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "claim_persistence_control": {
+    "expected_ids": [
+      "416db60b-2495-41f0-9f4a-3ac161a8af14"
+    ],
+    "observed_ids": [
+      "416db60b-2495-41f0-9f4a-3ac161a8af14"
+    ]
+  }
+}

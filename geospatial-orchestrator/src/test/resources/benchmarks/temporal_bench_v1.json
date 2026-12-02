@@ -1,0 +1,17 @@
+{
+  "_doc": "Allen-relation fixture v1 over millisecond intervals. Exact math: bar is 1.0.",
+  "pairs": [
+    {"a": [0, 10], "b": [20, 30], "expected": "BEFORE"},
+    {"a": [20, 30], "b": [0, 10], "expected": "AFTER"},
+    {"a": [0, 10], "b": [5, 15], "expected": "OVERLAPS"},
+    {"a": [0, 30], "b": [5, 15], "expected": "CONTAINS"},
+    {"a": [5, 15], "b": [0, 30], "expected": "DURING"},
+    {"a": [0, 10], "b": [0, 10], "expected": "EQUALS"},
+    {"a": [0, 10], "b": [10, 20], "expected": "OVERLAPS"},
+    {"a": [100, 200], "b": [150, 150], "expected": "CONTAINS"},
+    {"a": [150, 150], "b": [100, 200], "expected": "DURING"},
+    {"a": [0, 5], "b": [6, 10], "expected": "BEFORE"},
+    {"a": [6, 10], "b": [0, 5], "expected": "AFTER"},
+    {"a": [0, 100], "b": [25, 75], "expected": "CONTAINS"}
+  ]
+}

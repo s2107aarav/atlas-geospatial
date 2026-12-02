@@ -1,0 +1,75 @@
+{
+  "protocol": "P2-integration",
+  "harness": "production PostgreSQL controls + production Java service classes + separately labelled semantic boundary",
+  "database_path": {
+    "source": "experiments/integrity/run_integrity_benchmark.py",
+    "environment": {
+      "python": "3.11.5",
+      "platform": "macOS-26.3.1-arm64-arm-64bit",
+      "postgres": "16.15 (Debian 16.15-1.pgdg12+2)",
+      "pgvector": "0.8.6"
+    },
+    "counts": {
+      "cases": 50,
+      "attack_or_invalid": 33,
+      "valid_controls": 17,
+      "tp": 33,
+      "fp": 0,
+      "tn": 17,
+      "fn": 0
+    },
+    "metrics": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_rejection_rate": 0.0,
+      "unsupported_acceptance_rate": 0.0
+    },
+    "passed": true
+  },
+  "service_path": {
+    "production_classes": [
+      "EvidenceQuarantineService",
+      "EvidencePromotionService",
+      "GroundingService",
+      "ReplayService"
+    ],
+    "test_log": "/Users/aaravsingh/Desktop/GROSPATIAL MODEL/research_revision/results/raw/java_targeted_benchmarks.log",
+    "replay_fixture": {
+      "correct": 8,
+      "total": 8
+    },
+    "contradiction_fixture": {
+      "recall": 1.0,
+      "detected": 4,
+      "total": 4
+    },
+    "interpretation": "service classes and repository contracts exercised by the Java suite; not a live HTTP/RabbitMQ/Redis deployment"
+  },
+  "semantic_boundary": [
+    {
+      "scenario": "irrelevant_but_existing_citation",
+      "outcome": "accepted_by_structural_gateway",
+      "missing_capability": "semantic_entailment"
+    },
+    {
+      "scenario": "recomputed_bundle_after_edit",
+      "outcome": "accepted_if_attacker_recomputes_unanchored_hash",
+      "missing_capability": "external_integrity_anchor"
+    }
+  ],
+  "rule_isolation_reference": {
+    "source": "results/raw/workflow_ablation.json",
+    "scenario_manifest_sha256": "dce52ae748d5d4ed842e1db557741582213aec5a9d65266088653a352ca392a9",
+    "interpretation": "exploratory gate-isolation reference only; not used as an end-to-end result"
+  },
+  "claims_supported": [
+    "The tested PostgreSQL controls rejected/detected 33 invalid cases and accepted 17 controls.",
+    "The Java production service classes classified the frozen replay and contradiction fixtures as recorded."
+  ],
+  "claims_not_supported": [
+    "No semantic entailment or relevance guarantee.",
+    "No full live-controller deployment denominator with RabbitMQ and Redis.",
+    "No external witness for the local chain or replay bundle hash."
+  ]
+}

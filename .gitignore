@@ -1,0 +1,63 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Python virtual environment & cache
+ai-worker-env/
+.venv/
+venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.pytest_cache/
+**/.pytest_cache/
+.coverage/
+htmlcov/
+.mypy_cache/
+
+# Datasets and database dumps (too large for GitHub)
+data/
+*.dump
+*.backup
+seed_*.sql
+# Large raster and archive files
+*.zip
+*.tif
+!sample_images/**
+# NOTE: db/init/*.sql migrations are TRACKED. Do not ignore **/*.sql.
+
+# Model weights (too large, fetch via HF hub / checkpoint path)
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Node / Frontend build outputs (failsafes for nested projects)
+**/node_modules/
+**/dist/
+.env
+**/.env
+**/.env.local
+**/.env.development.local
+**/.env.test.local
+**/.env.production.local
+
+# Java / Maven build outputs (failsafes for nested projects)
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+**/build/
+
+# Generated evaluation output
+reports/

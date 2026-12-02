@@ -1,0 +1,31 @@
+{
+  "_doc": "Contradiction-recall fixture v1. Each case lists expected finding types (possibly empty). Recall bar: every expected type fires, no unexpected types fire.",
+  "day": 86400000,
+  "t0": 1714000000000,
+  "cases": [
+    {"name": "coverage-gap", "events": [{"title": "Clearing", "at": 0, "prec": "day", "links": ["o1", "o2"]}],
+     "evidence": {"o1": {"t": 30}, "o2": {"t": 31}}, "entities": [],
+     "expected": ["COVERAGE_MISMATCH"]},
+    {"name": "covered", "events": [{"title": "Clearing", "at": 0, "prec": "month", "links": ["o1"]}],
+     "evidence": {"o1": {"t": 5}}, "entities": [],
+     "expected": []},
+    {"name": "colocation", "events": [], "evidence": {
+      "o1": {"t": 0, "lat": 52.5, "lon": 13.4}, "o2": {"t": 0.25, "lat": 19.0, "lon": -155.0}},
+     "entities": [{"kind": "FACILITY", "name": "Q", "links": ["o1", "o2"]}],
+     "expected": ["IMPOSSIBLE_COLOCATION"]},
+    {"name": "vessel-exempt", "events": [], "evidence": {
+      "o1": {"t": 0, "lat": 52.5, "lon": 13.4}, "o2": {"t": 0.25, "lat": 19.0, "lon": -155.0}},
+     "entities": [{"kind": "VESSEL", "name": "V", "links": ["o1", "o2"]}],
+     "expected": []},
+    {"name": "antedated", "events": [], "evidence": {"o1": {"report": 0, "event": 10}},
+     "entities": [], "expected": ["REPORT_BEFORE_EVENT"]},
+    {"name": "timely-report", "events": [], "evidence": {"o1": {"report": 10, "event": 9}},
+     "entities": [], "expected": []},
+    {"name": "split", "events": [
+      {"title": "Phase one", "at": 0, "prec": "day", "links": ["o1"]},
+      {"title": "Phase two", "at": 30, "prec": "day", "links": ["o1"]}],
+     "evidence": {"o1": {}}, "entities": [],
+     "expected": ["SHARED_EVIDENCE_SPLIT"]},
+    {"name": "empty", "events": [], "evidence": {}, "entities": [], "expected": []}
+  ]
+}

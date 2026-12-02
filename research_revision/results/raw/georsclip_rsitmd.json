@@ -1,0 +1,17 @@
+{
+  "model": "Zilun/GeoRSCLIP:RS5M_ViT-B-32",
+  "revision": "4920188e6eba4e711ef9848cfd7cb77e874ee33f",
+  "n_images": 452,
+  "n_captions": 2260,
+  "text_to_image": {
+    "R@1": 12.35,
+    "R@5": 38.58,
+    "R@10": 55.31
+  },
+  "image_to_text": {
+    "R@1": 15.49,
+    "R@5": 32.96,
+    "R@10": 43.58
+  },
+  "mean_recall": 33.05
+}

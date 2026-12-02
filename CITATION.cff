@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: Atlas — Geospatial Investigation Platform
+version: 0.1.0
+date-released: 2026-12-02
+license: Apache-2.0
+repository-code: https://github.com/s2107aarav/atlas-geospatial
+url: https://github.com/s2107aarav/atlas-geospatial
+keywords:
+  - osint
+  - geoint
+  - earth-observation
+  - prithvi
+  - pgvector
+authors:
+  - family-names: Singh
+    given-names: Aarav
+    url: https://github.com/s2107aarav
+preferred-citation:
+  type: software
+  title: Atlas — Geospatial Investigation Platform
+  version: 0.1.0
+  notes: EuroSAT Helber et al. 2019 (DOI 10.1109/JSTARS.2019.2918242); NASA-IBM Prithvi-EO-1.0-100M; Copernicus Sentinel-2

@@ -1,0 +1,57 @@
+{
+  "protocol": "P8-persisted-investigation",
+  "base_url": "http://127.0.0.1:8080",
+  "investigation_id": "047649dc-b81d-421e-a0c0-5e317f7d00e5",
+  "evidence_ids": {
+    "before": "f4ba5a87-2165-412f-93ee-af36f0c56318",
+    "after": "f9c7b6c4-0cc6-4782-9587-71bc6f32e166",
+    "telemetry": "49374ead-661a-45db-88e3-8b6d51fafbf2"
+  },
+  "promotions": {
+    "before": {
+      "evidenceId": "f4ba5a87-2165-412f-93ee-af36f0c56318",
+      "tier": "REAL"
+    },
+    "after": {
+      "evidenceId": "f9c7b6c4-0cc6-4782-9587-71bc6f32e166",
+      "tier": "REAL"
+    },
+    "telemetry": {
+      "evidenceId": "49374ead-661a-45db-88e3-8b6d51fafbf2",
+      "tier": "REAL"
+    }
+  },
+  "hypothesis_id": "12e9020e-dccd-4e9e-8df5-7d17d6b14257",
+  "event_id": "31cd4460-876d-4544-93b2-263ca64ea642",
+  "requirement_id": "bea8f12e-ced4-4cc4-9b7b-e585b1a4020b",
+  "replay": {
+    "bundle_hash": "54cbfb4c8b746fb7c9592a550396157537f0d3aec32bfee0da8bba491c510d05",
+    "counts": {
+      "investigation": 1,
+      "requirement": 1,
+      "evidence": 3,
+      "entity": 0,
+      "entity_alias": 0,
+      "entity_evidence": 0,
+      "event": 1,
+      "event_evidence": 2,
+      "hypothesis": 1,
+      "hypothesis_evidence": 3,
+      "ach_cell": 0,
+      "collection_gap": 0,
+      "planned_action": 0,
+      "grounding_audit": 0,
+      "copilot_output": 0,
+      "investigation_journal": 6,
+      "signoff": 0,
+      "stac_scene": 0,
+      "evidence_promotion": 3,
+      "assessment_claim": 1
+    },
+    "verify": {
+      "valid": true,
+      "problems": []
+    }
+  },
+  "interpretation_boundary": "This is an illustrative two-scene change trace, not a validated burn-severity map, causal attribution, or operational forensic conclusion. Scene-level cloud percentages do not certify cloud-free pixels inside the crop."
+}

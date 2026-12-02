@@ -1,0 +1,74 @@
+.atlas-year-selector {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid var(--tactical-border);
+  border-radius: 8px;
+  background: var(--tactical-panel);
+  box-shadow: var(--atlas-shadow);
+}
+
+.atlas-year-options,
+.atlas-year-navigation {
+  display: flex;
+  gap: 6px;
+}
+
+.atlas-year-options {
+  flex: 1 1 max-content;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.atlas-year-navigation {
+  margin-inline-start: auto;
+}
+
+.atlas-year-selector button {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--tactical-border);
+  border-radius: 6px;
+  background: var(--tactical-dark);
+  color: var(--tactical-text);
+  font-size: 13px;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+
+.atlas-year-options button {
+  min-width: 52px;
+  padding-inline: 5px;
+}
+
+.atlas-year-selector button:hover:enabled:not([aria-pressed='true']) {
+  border-color: var(--tactical-accent);
+  background: var(--atlas-soft);
+}
+
+.atlas-year-options button[aria-pressed='true'] {
+  border-color: var(--tactical-accent);
+  background: var(--tactical-accent);
+  color: var(--tactical-panel);
+  font-weight: 700;
+}
+
+.atlas-year-selector button:focus-visible {
+  outline-offset: 2px;
+}
+
+.atlas-year-navigation button:disabled {
+  opacity: .45;
+}
+
+.atlas-year-navigation button:first-child svg {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 700px) {
+  .atlas-year-navigation { margin-inline-start: 0; }
+}

@@ -1,0 +1,263 @@
+{
+  "protocol": "P8-strengthened-real-world-v1",
+  "case": "Lahaina, Maui, multi-scene cloud-masked public Sentinel-2 L2A",
+  "event_date": "2023-08-08T00:00:00Z",
+  "bbox_wgs84": [
+    -156.695,
+    20.865,
+    -156.64,
+    20.91
+  ],
+  "stac_api": "https://earth-search.aws.element84.com/v1/search",
+  "collection": "sentinel-2-l2a",
+  "scene_selection": {
+    "window_days_used": 45,
+    "min_scenes": 2,
+    "max_scenes": 3,
+    "max_scene_cloud_percent": 20.0,
+    "min_clear_fraction": 0.8,
+    "pre": [
+      {
+        "id": "S2A_4QGJ_20230803_0_L2A",
+        "datetime": "2023-08-03T21:09:39.674000Z",
+        "scene_cloud_percent": 5.951224,
+        "asset_hrefs": {
+          "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230803_0_L2A/B02.tif",
+          "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230803_0_L2A/B03.tif",
+          "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230803_0_L2A/B04.tif",
+          "nir08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230803_0_L2A/B8A.tif",
+          "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230803_0_L2A/B11.tif",
+          "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230803_0_L2A/B12.tif",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230803_0_L2A/SCL.tif"
+        },
+        "clear_fraction": 0.9974489795918368,
+        "selection_window_days": 45,
+        "accepted": true
+      },
+      {
+        "id": "S2A_4QGJ_20230724_0_L2A",
+        "datetime": "2023-07-24T21:09:39.138000Z",
+        "scene_cloud_percent": 8.160262,
+        "asset_hrefs": {
+          "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B02.tif",
+          "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B03.tif",
+          "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B04.tif",
+          "nir08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B8A.tif",
+          "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B11.tif",
+          "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/B12.tif",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230724_0_L2A/SCL.tif"
+        },
+        "clear_fraction": 0.9940808354591837,
+        "selection_window_days": 45,
+        "accepted": true
+      },
+      {
+        "id": "S2A_4QGJ_20230714_0_L2A",
+        "datetime": "2023-07-14T21:09:39.300000Z",
+        "scene_cloud_percent": 6.593546,
+        "asset_hrefs": {
+          "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230714_0_L2A/B02.tif",
+          "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230714_0_L2A/B03.tif",
+          "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230714_0_L2A/B04.tif",
+          "nir08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230714_0_L2A/B8A.tif",
+          "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230714_0_L2A/B11.tif",
+          "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230714_0_L2A/B12.tif",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/7/S2A_4QGJ_20230714_0_L2A/SCL.tif"
+        },
+        "clear_fraction": 0.998046875,
+        "selection_window_days": 45,
+        "accepted": true
+      }
+    ],
+    "post": [
+      {
+        "id": "S2B_4QGJ_20230808_0_L2A",
+        "datetime": "2023-08-08T21:09:39.830000Z",
+        "scene_cloud_percent": 8.453847,
+        "asset_hrefs": {
+          "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230808_0_L2A/B02.tif",
+          "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230808_0_L2A/B03.tif",
+          "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230808_0_L2A/B04.tif",
+          "nir08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230808_0_L2A/B8A.tif",
+          "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230808_0_L2A/B11.tif",
+          "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230808_0_L2A/B12.tif",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230808_0_L2A/SCL.tif"
+        },
+        "clear_fraction": 0.9992227359693877,
+        "selection_window_days": 45,
+        "accepted": true
+      },
+      {
+        "id": "S2A_4QGJ_20230813_0_L2A",
+        "datetime": "2023-08-13T21:09:39.752000Z",
+        "scene_cloud_percent": 6.74056,
+        "asset_hrefs": {
+          "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230813_0_L2A/B02.tif",
+          "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230813_0_L2A/B03.tif",
+          "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230813_0_L2A/B04.tif",
+          "nir08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230813_0_L2A/B8A.tif",
+          "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230813_0_L2A/B11.tif",
+          "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230813_0_L2A/B12.tif",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2A_4QGJ_20230813_0_L2A/SCL.tif"
+        },
+        "clear_fraction": 0.9832589285714286,
+        "selection_window_days": 45,
+        "accepted": true
+      },
+      {
+        "id": "S2B_4QGJ_20230818_0_L2A",
+        "datetime": "2023-08-18T21:09:39.722000Z",
+        "scene_cloud_percent": 8.564623,
+        "asset_hrefs": {
+          "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B02.tif",
+          "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B03.tif",
+          "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B04.tif",
+          "nir08": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B8A.tif",
+          "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B11.tif",
+          "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/B12.tif",
+          "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/4/Q/GJ/2023/8/S2B_4QGJ_20230818_0_L2A/SCL.tif"
+        },
+        "clear_fraction": 0.9562141262755102,
+        "selection_window_days": 45,
+        "accepted": true
+      }
+    ]
+  },
+  "stac_response_sha256": {
+    "pre": "29855bd99e286e4da4b405546695d29e11122bbef5c1b9f319ad1da08d0685e2",
+    "post": "29855bd99e286e4da4b405546695d29e11122bbef5c1b9f319ad1da08d0685e2"
+  },
+  "mtbs_reference": {
+    "service_url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_MTBS_01/MapServer/80/query",
+    "layer": "2023 Burned Area Boundaries",
+    "response_sha256": "a20d67d4d3fb0e9cdab46085944ac03695e31e0bc6f3c9e81aa4349b04d7f3a6",
+    "feature_properties": {
+      "objectid": 919894,
+      "fire_id": "HI2088015667520230808",
+      "fire_name": "LAHAINA",
+      "year": 2023,
+      "startmonth": 8,
+      "startday": 9,
+      "fire_type": "Wildfire",
+      "acres": 2128,
+      "irwinid": "50DA0435-CAA7-4A84-9EB3-281510B41D43",
+      "map_id": 10031749,
+      "map_prog": "MTBS",
+      "asmnt_type": "Initial",
+      "ig_date": 20230809,
+      "pre_id": "806304620230807",
+      "post_id": "906404620230822",
+      "perim_id": null,
+      "dnbr_offst": 31,
+      "dnbr_stddv": 23,
+      "nodata_threshold": -970,
+      "greenness_threshold": -150,
+      "low_threshold": 70,
+      "moderate_threshold": 9999,
+      "high_threshold": 9999,
+      "comments": null,
+      "latitude": 20.8785816,
+      "longitude": -156.6712356,
+      "st_area(shape)": 0.0007470455742773206,
+      "st_perimeter(shape)": 0.22312630293606203
+    }
+  },
+  "mask_policy": {
+    "clear_scl_classes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "grid_size": 224,
+    "resampling": "bilinear reflectance, nearest SCL"
+  },
+  "metrics": {
+    "clear_fraction_pre_composite": 0.9981863839285714,
+    "clear_fraction_post_composite": 0.9862284757653061,
+    "inside_perimeter": {
+      "ndvi_delta": {
+        "n": 10808,
+        "median": -0.10596748441457748,
+        "q25": -0.20372432097792625,
+        "q75": -0.06970145367085934
+      },
+      "dnbr": {
+        "n": 10808,
+        "median": 0.22460851818323135,
+        "q25": 0.13012366741895676,
+        "q75": 0.29822708666324615
+      }
+    },
+    "matched_control_ring": {
+      "ndvi_delta": {
+        "n": 9502,
+        "median": -0.015550156123936176,
+        "q25": -0.04421558417379856,
+        "q75": 0.010594667866826057
+      },
+      "dnbr": {
+        "n": 9502,
+        "median": 0.003018505871295929,
+        "q25": -0.01225651241838932,
+        "q75": 0.024515865836292505
+      }
+    },
+    "negative_control_pre_vs_pre": {
+      "n": 49839,
+      "median": 0.01479560136795044,
+      "q25": 0.005998298525810242,
+      "q75": 0.024577230215072632
+    },
+    "block_bootstrap": {
+      "ndvi_delta_inside_minus_control": {
+        "n_blocks": 62,
+        "median_difference": -0.08063173294067383,
+        "ci95_low": -0.12290779682225547,
+        "ci95_high": -0.06534184226766229
+      },
+      "dnbr_inside_minus_control": {
+        "n_blocks": 62,
+        "median_difference": 0.2249318677932024,
+        "ci95_low": 0.19842288054060192,
+        "ci95_high": 0.25242655598558483
+      }
+    },
+    "fixed_dnbr_threshold_vs_mtbs_perimeter": {
+      "threshold": 0.27,
+      "tp": 3717,
+      "fp": 143,
+      "fn": 7091,
+      "iou": 0.3394210574376769,
+      "interpretation": "agreement with published perimeter, not independent ground truth"
+    }
+  },
+  "bootstrap": {
+    "seed": 20261015,
+    "repetitions": 1000,
+    "block_size_pixels": 16
+  },
+  "environment": {
+    "python": "3.11.5",
+    "numpy": "2.4.6",
+    "rasterio": "1.4.4",
+    "platform": "macOS-26.3.1-arm64-arm-64bit"
+  },
+  "figure_sha256": "f24ee4bcd7592d9f3978fbbadcaa51c38258fcd2e2d83fb13cf02f37bd525f25",
+  "elapsed_seconds": 299.244,
+  "interpretation_boundary": "Descriptive public-source change trace with provenance and published-perimeter agreement; not causal attribution, forensic authenticity, operational readiness, or independent burn-severity ground truth.",
+  "provenance_replay": {
+    "status": "verified_against_frozen_integration_artifact",
+    "source_artifact": "/Users/aaravsingh/Desktop/GROSPATIAL MODEL/research_revision/results/raw/workflow_ablation_integration.json",
+    "raw_counts": {
+      "integrity_cases": 50,
+      "invalid_or_attack_cases": 33,
+      "valid_controls": 17,
+      "replay_fixture_correct": 8,
+      "replay_fixture_total": 8,
+      "contradiction_fixture_detected": 4,
+      "contradiction_fixture_total": 4
+    },
+    "interpretation": "Implementation and replay consistency checks; not field accuracy or semantic entailment."
+  }
+}

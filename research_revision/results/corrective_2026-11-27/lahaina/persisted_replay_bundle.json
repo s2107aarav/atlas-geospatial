@@ -1,0 +1,328 @@
+{
+  "version": "replay/2",
+  "exportedAt": "2026-11-27 16:32:25.779",
+  "investigationId": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+  "tables": {
+    "investigation": [
+      {
+        "id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "title": "Lahaina public Sentinel-2 change trace",
+        "question": "What reproducible spectral and model changes are observed in the fixed Lahaina crop between the two public scenes?",
+        "status": "OPEN",
+        "created_at": "2026-11-27T16:32:25.604+05:30"
+      }
+    ],
+    "requirement": [
+      {
+        "id": "087c12e5-5c95-4db4-9406-5d51ac777220",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "code": "PIR-01",
+        "question": "What changes are measured, and what remains unproven?",
+        "status": "OPEN",
+        "analyst": "revision-audit",
+        "created_at": "2026-11-27T16:32:25.709+05:30"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "cd93b037-b744-4355-9879-08531ddab809",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "source_type": "DOCUMENT",
+        "source_uri": "pasted-text",
+        "publisher": "Element84 Earth Search STAC",
+        "collected_at": "2026-11-27T16:32:25.613+05:30",
+        "observed_at": null,
+        "time_precision": "unknown",
+        "mime": "text/plain",
+        "sha256": "f75ab4dce69069ea6d009163de5cc0f8daac4e093972fae9ab1927039f203ce3",
+        "ingest_method": "DOCUMENT_INTAKE",
+        "transform_chain": [
+          "document-intake"
+        ],
+        "model_id": null,
+        "model_revision": null,
+        "strength": "THIRD_PARTY_REPORT",
+        "synthetic": false,
+        "task_id": null,
+        "tactical_terrain_id": null,
+        "analyst_note": "STAC item S2A_4QGJ_20230724_0_L2A; public COG window; bbox [-156.695, 20.865, -156.64, 20.91]; crop hash 01ccc117ff71518a1b33154a1ec8071312175f799c171e148754e471de2c3c2b; scene source https://earth-search.aws.element84.com/v1/search collection sentinel-2-l2a.",
+        "created_at": null,
+        "event_time": null,
+        "report_time": "2023-07-25T02:39:39.138+05:30",
+        "temporal_quality": "date_only",
+        "provenance_class": "REAL",
+        "prior_hash": "598cb4101c4187b6a06bc79001b6b0f5bd9e48a5389e69e098a57ab40bd7acbe",
+        "chain_hash": "f15cc43e82282c0a818b90bd17937eda25444bc1612ca5cf136f89c86db34ba3",
+        "chain_sequence": 28,
+        "chain_version": 2
+      },
+      {
+        "id": "af7f745c-e01a-4a3d-8bd6-640fc992576c",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "source_type": "DOCUMENT",
+        "source_uri": "pasted-text",
+        "publisher": "Element84 Earth Search STAC",
+        "collected_at": "2026-11-27T16:32:25.62+05:30",
+        "observed_at": null,
+        "time_precision": "unknown",
+        "mime": "text/plain",
+        "sha256": "0af6e5b5806672a70f55263ac8de1626a577df8ac90acc2b4c775690c5292daf",
+        "ingest_method": "DOCUMENT_INTAKE",
+        "transform_chain": [
+          "document-intake"
+        ],
+        "model_id": null,
+        "model_revision": null,
+        "strength": "THIRD_PARTY_REPORT",
+        "synthetic": false,
+        "task_id": null,
+        "tactical_terrain_id": null,
+        "analyst_note": "STAC item S2B_4QGJ_20230818_0_L2A; public COG window; bbox [-156.695, 20.865, -156.64, 20.91]; crop hash 06368fd5c3ebaf5190c8beaa121e473a726a4f70550d0293f3703d08d2419fc2; scene source https://earth-search.aws.element84.com/v1/search collection sentinel-2-l2a.",
+        "created_at": null,
+        "event_time": null,
+        "report_time": "2023-08-19T02:39:39.722+05:30",
+        "temporal_quality": "date_only",
+        "provenance_class": "REAL",
+        "prior_hash": "f15cc43e82282c0a818b90bd17937eda25444bc1612ca5cf136f89c86db34ba3",
+        "chain_hash": "84dba357f57a6deae5c2cd287ca8d9d442b0a786094a0bdef6fea53981dbd955",
+        "chain_sequence": 29,
+        "chain_version": 2
+      },
+      {
+        "id": "998fa186-49ae-4072-9d91-362655797a87",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "source_type": "ANALYST_OBSERVATION",
+        "source_uri": "analyst-note",
+        "publisher": "revision-audit",
+        "collected_at": "2026-11-27T16:32:25.628+05:30",
+        "observed_at": "2026-10-08T05:30:00+05:30",
+        "time_precision": "day",
+        "mime": "text/plain",
+        "sha256": "23b5ecfe1569b7c9a3f43d98b2494c2ab6667ff7bcbcc0f73b4786afadea2168",
+        "ingest_method": "ANALYST_CREATED",
+        "transform_chain": [
+          "analyst-created"
+        ],
+        "model_id": null,
+        "model_revision": null,
+        "strength": "ANALYST_JUDGMENT",
+        "synthetic": false,
+        "task_id": null,
+        "tactical_terrain_id": null,
+        "analyst_note": "Deterministic assessment telemetry: NDVI delta=-0.09389349; dNBR=0.08813614; fraction dNBR>0.27=0.11385922; Prithvi cosine distance=0.00450057. Descriptive only; no causal or forensic conclusion.",
+        "created_at": null,
+        "event_time": null,
+        "report_time": null,
+        "temporal_quality": "inferred",
+        "provenance_class": "REAL",
+        "prior_hash": "84dba357f57a6deae5c2cd287ca8d9d442b0a786094a0bdef6fea53981dbd955",
+        "chain_hash": "78c19468be012981b5e69a4f1c0f15e1806a3ca5d66e63f1919e4af979253f33",
+        "chain_sequence": 30,
+        "chain_version": 2
+      }
+    ],
+    "entity": [],
+    "entity_alias": [],
+    "entity_evidence": [],
+    "event": [
+      {
+        "id": "57aa5f76-8b8e-431f-95c2-9261431a8d18",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "title": "Public Sentinel-2 before/after crop comparison",
+        "observed_at": "2023-08-19T02:39:39.722+05:30",
+        "time_precision": "day",
+        "analyst_justification": "Two independently identified STAC scenes bracket the descriptive comparison.",
+        "created_at": "2026-11-27T16:32:25.7+05:30"
+      }
+    ],
+    "event_evidence": [
+      {
+        "event_id": "57aa5f76-8b8e-431f-95c2-9261431a8d18",
+        "evidence_id": "af7f745c-e01a-4a3d-8bd6-640fc992576c",
+        "role": "SUPPORTS"
+      },
+      {
+        "event_id": "57aa5f76-8b8e-431f-95c2-9261431a8d18",
+        "evidence_id": "cd93b037-b744-4355-9879-08531ddab809",
+        "role": "SUPPORTS"
+      }
+    ],
+    "hypothesis": [
+      {
+        "id": "6fc0ffc7-e803-4fb3-a2f2-3081e731f82b",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "statement": "The fixed Lahaina crop exhibits a measurable post-event spectral change between the two public Sentinel-2 observations.",
+        "status": "OPEN",
+        "analyst": "revision-audit",
+        "created_at": "2026-11-27T16:32:25.665+05:30",
+        "origin": "ANALYST"
+      }
+    ],
+    "hypothesis_evidence": [
+      {
+        "hypothesis_id": "6fc0ffc7-e803-4fb3-a2f2-3081e731f82b",
+        "evidence_id": "998fa186-49ae-4072-9d91-362655797a87",
+        "stance": "NEUTRAL",
+        "note": "case packet link",
+        "analyst": "revision-audit",
+        "created_at": "2026-11-27T16:32:25.690244+05:30",
+        "strength": "MODERATE"
+      },
+      {
+        "hypothesis_id": "6fc0ffc7-e803-4fb3-a2f2-3081e731f82b",
+        "evidence_id": "af7f745c-e01a-4a3d-8bd6-640fc992576c",
+        "stance": "SUPPORTS",
+        "note": "case packet link",
+        "analyst": "revision-audit",
+        "created_at": "2026-11-27T16:32:25.682387+05:30",
+        "strength": "STRONG"
+      },
+      {
+        "hypothesis_id": "6fc0ffc7-e803-4fb3-a2f2-3081e731f82b",
+        "evidence_id": "cd93b037-b744-4355-9879-08531ddab809",
+        "stance": "SUPPORTS",
+        "note": "case packet link",
+        "analyst": "revision-audit",
+        "created_at": "2026-11-27T16:32:25.671467+05:30",
+        "strength": "STRONG"
+      }
+    ],
+    "ach_cell": [],
+    "collection_gap": [],
+    "planned_action": [],
+    "grounding_audit": [],
+    "copilot_output": [],
+    "investigation_journal": [
+      {
+        "id": "f4cfa28a-c29b-40cc-93ee-872914f9d716",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "actor": "revision-audit",
+        "action": "EVIDENCE_PROMOTED",
+        "detail": "cd93b037-b744-4355-9879-08531ddab809 -> REAL",
+        "prev_hash": null,
+        "hash": "1d1f6a13ca3c402887759ae1324d71ec988141121816661a813448e04bc8cf98",
+        "created_at": "2026-11-27T16:32:25.637+05:30"
+      },
+      {
+        "id": "30ada99f-f42d-46d8-a8f4-1154aeae33af",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "actor": "revision-audit",
+        "action": "EVIDENCE_PROMOTED",
+        "detail": "af7f745c-e01a-4a3d-8bd6-640fc992576c -> REAL",
+        "prev_hash": "1d1f6a13ca3c402887759ae1324d71ec988141121816661a813448e04bc8cf98",
+        "hash": "fe15d14fb152fb64b01f596a09777214882604753539007a6cb2cdf8152f9ff7",
+        "created_at": "2026-11-27T16:32:25.647+05:30"
+      },
+      {
+        "id": "8f8094f0-b847-40ce-8e14-5ae32af18c20",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "actor": "revision-audit",
+        "action": "EVIDENCE_PROMOTED",
+        "detail": "998fa186-49ae-4072-9d91-362655797a87 -> REAL",
+        "prev_hash": "fe15d14fb152fb64b01f596a09777214882604753539007a6cb2cdf8152f9ff7",
+        "hash": "01fc96ef4354b2364dcab92989714a389e28954e110f84df639db17b3d5d3b3a",
+        "created_at": "2026-11-27T16:32:25.657+05:30"
+      },
+      {
+        "id": "cb62f442-ac67-476c-851b-a54be0c1e755",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "actor": "revision-audit",
+        "action": "EVIDENCE_LINKED",
+        "detail": "6fc0ffc7-e803-4fb3-a2f2-3081e731f82b SUPPORTS cd93b037-b744-4355-9879-08531ddab809",
+        "prev_hash": "01fc96ef4354b2364dcab92989714a389e28954e110f84df639db17b3d5d3b3a",
+        "hash": "0e140b7d10d4b61c8816430ff65e64bc42d27939a6731b70d4b82b442d056e59",
+        "created_at": "2026-11-27T16:32:25.675+05:30"
+      },
+      {
+        "id": "1c0d8f5a-7a7e-4dfb-bd0c-4de7d4c24586",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "actor": "revision-audit",
+        "action": "EVIDENCE_LINKED",
+        "detail": "6fc0ffc7-e803-4fb3-a2f2-3081e731f82b SUPPORTS af7f745c-e01a-4a3d-8bd6-640fc992576c",
+        "prev_hash": "0e140b7d10d4b61c8816430ff65e64bc42d27939a6731b70d4b82b442d056e59",
+        "hash": "d2af6d6d7bb87c41fcfe0c2600a4903b268efbcc8961a94ed32caa9223736351",
+        "created_at": "2026-11-27T16:32:25.685+05:30"
+      },
+      {
+        "id": "1605c7d9-c8bf-4a58-97d2-3f7a5812f1ff",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "actor": "revision-audit",
+        "action": "EVIDENCE_LINKED",
+        "detail": "6fc0ffc7-e803-4fb3-a2f2-3081e731f82b NEUTRAL 998fa186-49ae-4072-9d91-362655797a87",
+        "prev_hash": "d2af6d6d7bb87c41fcfe0c2600a4903b268efbcc8961a94ed32caa9223736351",
+        "hash": "e2ef4225c0c3b3bd202075bb540f3b6745ec047bdb28bf18c74775efda93fe7d",
+        "created_at": "2026-11-27T16:32:25.692+05:30"
+      }
+    ],
+    "signoff": [],
+    "stac_scene": [],
+    "evidence_promotion": [
+      {
+        "evidence_id": "998fa186-49ae-4072-9d91-362655797a87",
+        "reviewer": "revision-audit",
+        "justification": "public source and deterministic transform recorded in the case packet",
+        "promoted_at": "2026-11-27T16:32:25.654+05:30",
+        "previous_class": "UNVERIFIED",
+        "new_class": "REAL",
+        "event_hash": "7e908edfe2fbf709ab6052a6ac8bb9746d1eff1af477fcbb39a6f709da8e959d"
+      },
+      {
+        "evidence_id": "af7f745c-e01a-4a3d-8bd6-640fc992576c",
+        "reviewer": "revision-audit",
+        "justification": "public source and deterministic transform recorded in the case packet",
+        "promoted_at": "2026-11-27T16:32:25.644+05:30",
+        "previous_class": "UNVERIFIED",
+        "new_class": "REAL",
+        "event_hash": "828fe223feb3c742c56074d11390ab7a002cbcdf0c112b79ac923c271b635a6e"
+      },
+      {
+        "evidence_id": "cd93b037-b744-4355-9879-08531ddab809",
+        "reviewer": "revision-audit",
+        "justification": "public source and deterministic transform recorded in the case packet",
+        "promoted_at": "2026-11-27T16:32:25.634+05:30",
+        "previous_class": "UNVERIFIED",
+        "new_class": "REAL",
+        "event_hash": "292d26c77f2292f91243f8fc08875c12edb9aa8614a87db0dcc8e772342de6cd"
+      }
+    ],
+    "assessment_claim": [
+      {
+        "id": "1a9b4399-0932-4673-a920-5c3c39f41d90",
+        "investigation_id": "036c7c33-8bfa-471e-9abd-c97d81427b79",
+        "text": "The fixed Lahaina crop exhibits a measurable post-event spectral change (NDVI delta, dNBR) between the two public Sentinel-2 observations, though this is descriptive and does not prove causation.",
+        "evidence_ids": [
+          "cd93b037-b744-4355-9879-08531ddab809",
+          "af7f745c-e01a-4a3d-8bd6-640fc992576c",
+          "998fa186-49ae-4072-9d91-362655797a87"
+        ],
+        "nli_score": null,
+        "status": "SUPPORTED",
+        "created_at": "2026-11-27T16:32:25.720085+05:30"
+      }
+    ]
+  },
+  "counts": {
+    "investigation": 1,
+    "requirement": 1,
+    "evidence": 3,
+    "entity": 0,
+    "entity_alias": 0,
+    "entity_evidence": 0,
+    "event": 1,
+    "event_evidence": 2,
+    "hypothesis": 1,
+    "hypothesis_evidence": 3,
+    "ach_cell": 0,
+    "collection_gap": 0,
+    "planned_action": 0,
+    "grounding_audit": 0,
+    "copilot_output": 0,
+    "investigation_journal": 6,
+    "signoff": 0,
+    "stac_scene": 0,
+    "evidence_promotion": 3,
+    "assessment_claim": 1
+  },
+  "modelVersions": [],
+  "bundleHash": "9cd74e43216e0291f47cf76c428b01af726562cbbc34ec33d04fbe28162e2c21"
+}
